@@ -1,0 +1,3353 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "lotNumber": "634",
+        "street": "RIN TIN TIN",
+        "section": "RIN TIN TIN",
+        "address": "634 RIN TIN TIN"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -111.5859503047759,
+              33.32416699604743
+            ],
+            [
+              -111.58583030477591,
+              33.32416699604743
+            ],
+            [
+              -111.58583030477591,
+              33.32401699604743
+            ],
+            [
+              -111.5859503047759,
+              33.32401699604743
+            ],
+            [
+              -111.5859503047759,
+              33.32416699604743
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "lotNumber": "655",
+        "street": "RIN TIN TIN",
+        "section": "RIN TIN TIN",
+        "address": "655 RIN TIN TIN"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -111.5858153047759,
+              33.32416699604743
+            ],
+            [
+              -111.58569530477591,
+              33.32416699604743
+            ],
+            [
+              -111.58569530477591,
+              33.32401699604743
+            ],
+            [
+              -111.5858153047759,
+              33.32401699604743
+            ],
+            [
+              -111.5858153047759,
+              33.32416699604743
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "lotNumber": "680",
+        "street": "BUD ABBOTT",
+        "section": "BUD ABBOTT",
+        "address": "680 BUD ABBOTT"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -111.58528806024188,
+              33.32416699604743
+            ],
+            [
+              -111.58516806024188,
+              33.32416699604743
+            ],
+            [
+              -111.58516806024188,
+              33.32401699604743
+            ],
+            [
+              -111.58528806024188,
+              33.32401699604743
+            ],
+            [
+              -111.58528806024188,
+              33.32416699604743
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "lotNumber": "699",
+        "street": "BUD ABBOTT",
+        "section": "BUD ABBOTT",
+        "address": "699 BUD ABBOTT"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -111.58515306024188,
+              33.32416699604743
+            ],
+            [
+              -111.58503306024188,
+              33.32416699604743
+            ],
+            [
+              -111.58503306024188,
+              33.32401699604743
+            ],
+            [
+              -111.58515306024188,
+              33.32401699604743
+            ],
+            [
+              -111.58515306024188,
+              33.32416699604743
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "lotNumber": "712",
+        "street": "LOU COSTELLO",
+        "section": "LOU COSTELLO",
+        "address": "712 LOU COSTELLO"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -111.58462581570785,
+              33.32416699604743
+            ],
+            [
+              -111.58450581570786,
+              33.32416699604743
+            ],
+            [
+              -111.58450581570786,
+              33.32401699604743
+            ],
+            [
+              -111.58462581570785,
+              33.32401699604743
+            ],
+            [
+              -111.58462581570785,
+              33.32416699604743
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "lotNumber": "735",
+        "street": "LOU COSTELLO",
+        "section": "LOU COSTELLO",
+        "address": "735 LOU COSTELLO"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -111.58449081570785,
+              33.32416699604743
+            ],
+            [
+              -111.58437081570786,
+              33.32416699604743
+            ],
+            [
+              -111.58437081570786,
+              33.32401699604743
+            ],
+            [
+              -111.58449081570785,
+              33.32401699604743
+            ],
+            [
+              -111.58449081570785,
+              33.32416699604743
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "lotNumber": "746",
+        "street": "TYRONE POWER",
+        "section": "TYRONE POWER",
+        "address": "746 TYRONE POWER"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -111.58396357117383,
+              33.32416699604743
+            ],
+            [
+              -111.58384357117383,
+              33.32416699604743
+            ],
+            [
+              -111.58384357117383,
+              33.32401699604743
+            ],
+            [
+              -111.58396357117383,
+              33.32401699604743
+            ],
+            [
+              -111.58396357117383,
+              33.32416699604743
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "lotNumber": "769",
+        "street": "TYRONE POWER",
+        "section": "TYRONE POWER",
+        "address": "769 TYRONE POWER"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -111.58382857117383,
+              33.32416699604743
+            ],
+            [
+              -111.58370857117383,
+              33.32416699604743
+            ],
+            [
+              -111.58370857117383,
+              33.32401699604743
+            ],
+            [
+              -111.58382857117383,
+              33.32401699604743
+            ],
+            [
+              -111.58382857117383,
+              33.32416699604743
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "lotNumber": "780",
+        "street": "ERROL FLYNN",
+        "section": "ERROL FLYNN",
+        "address": "780 ERROL FLYNN"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -111.5833013266398,
+              33.32416699604743
+            ],
+            [
+              -111.5831813266398,
+              33.32416699604743
+            ],
+            [
+              -111.5831813266398,
+              33.32401699604743
+            ],
+            [
+              -111.5833013266398,
+              33.32401699604743
+            ],
+            [
+              -111.5833013266398,
+              33.32416699604743
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "lotNumber": "803",
+        "street": "ERROL FLYNN",
+        "section": "ERROL FLYNN",
+        "address": "803 ERROL FLYNN"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -111.5831663266398,
+              33.32416699604743
+            ],
+            [
+              -111.5830463266398,
+              33.32416699604743
+            ],
+            [
+              -111.5830463266398,
+              33.32401699604743
+            ],
+            [
+              -111.5831663266398,
+              33.32401699604743
+            ],
+            [
+              -111.5831663266398,
+              33.32416699604743
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "lotNumber": "814",
+        "street": "GARY COOPER",
+        "section": "GARY COOPER",
+        "address": "814 GARY COOPER"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -111.58263908210577,
+              33.32416699604743
+            ],
+            [
+              -111.58251908210578,
+              33.32416699604743
+            ],
+            [
+              -111.58251908210578,
+              33.32401699604743
+            ],
+            [
+              -111.58263908210577,
+              33.32401699604743
+            ],
+            [
+              -111.58263908210577,
+              33.32416699604743
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "lotNumber": "837",
+        "street": "GARY COOPER",
+        "section": "GARY COOPER",
+        "address": "837 GARY COOPER"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -111.58250408210577,
+              33.32416699604743
+            ],
+            [
+              -111.58238408210578,
+              33.32416699604743
+            ],
+            [
+              -111.58238408210578,
+              33.32401699604743
+            ],
+            [
+              -111.58250408210577,
+              33.32401699604743
+            ],
+            [
+              -111.58250408210577,
+              33.32416699604743
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "lotNumber": "848",
+        "street": "BING CROSBY",
+        "section": "BING CROSBY",
+        "address": "848 BING CROSBY"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -111.58197683757173,
+              33.32416699604743
+            ],
+            [
+              -111.58185683757173,
+              33.32416699604743
+            ],
+            [
+              -111.58185683757173,
+              33.32401699604743
+            ],
+            [
+              -111.58197683757173,
+              33.32401699604743
+            ],
+            [
+              -111.58197683757173,
+              33.32416699604743
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "lotNumber": "871",
+        "street": "BING CROSBY",
+        "section": "BING CROSBY",
+        "address": "871 BING CROSBY"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -111.58184183757173,
+              33.32416699604743
+            ],
+            [
+              -111.58172183757173,
+              33.32416699604743
+            ],
+            [
+              -111.58172183757173,
+              33.32401699604743
+            ],
+            [
+              -111.58184183757173,
+              33.32401699604743
+            ],
+            [
+              -111.58184183757173,
+              33.32416699604743
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "lotNumber": "877",
+        "street": "PALM SPRINGS DRIVE<br/>KATHERINE HEPBURN",
+        "section": "PALM SPRINGS DRIVE<br/>KATHERINE HEPBURN",
+        "address": "877 PALM SPRINGS DRIVE<br/>KATHERINE HEPBURN"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -111.5813145930377,
+              33.32416699604743
+            ],
+            [
+              -111.58119459303771,
+              33.32416699604743
+            ],
+            [
+              -111.58119459303771,
+              33.32401699604743
+            ],
+            [
+              -111.5813145930377,
+              33.32401699604743
+            ],
+            [
+              -111.5813145930377,
+              33.32416699604743
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "lotNumber": "878",
+        "street": "PALM SPRINGS DRIVE<br/>KATHERINE HEPBURN",
+        "section": "PALM SPRINGS DRIVE<br/>KATHERINE HEPBURN",
+        "address": "878 PALM SPRINGS DRIVE<br/>KATHERINE HEPBURN"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -111.5811795930377,
+              33.32416699604743
+            ],
+            [
+              -111.58105959303771,
+              33.32416699604743
+            ],
+            [
+              -111.58105959303771,
+              33.32401699604743
+            ],
+            [
+              -111.5811795930377,
+              33.32401699604743
+            ],
+            [
+              -111.5811795930377,
+              33.32416699604743
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "lotNumber": "879",
+        "street": "PALM SPRINGS DRIVE<br/>KATHERINE HEPBURN",
+        "section": "PALM SPRINGS DRIVE<br/>KATHERINE HEPBURN",
+        "address": "879 PALM SPRINGS DRIVE<br/>KATHERINE HEPBURN"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -111.5810445930377,
+              33.32416699604743
+            ],
+            [
+              -111.58092459303771,
+              33.32416699604743
+            ],
+            [
+              -111.58092459303771,
+              33.32401699604743
+            ],
+            [
+              -111.5810445930377,
+              33.32401699604743
+            ],
+            [
+              -111.5810445930377,
+              33.32416699604743
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "lotNumber": "880",
+        "street": "PALM SPRINGS DRIVE<br/>KATHERINE HEPBURN",
+        "section": "PALM SPRINGS DRIVE<br/>KATHERINE HEPBURN",
+        "address": "880 PALM SPRINGS DRIVE<br/>KATHERINE HEPBURN"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -111.5809095930377,
+              33.32416699604743
+            ],
+            [
+              -111.58078959303771,
+              33.32416699604743
+            ],
+            [
+              -111.58078959303771,
+              33.32401699604743
+            ],
+            [
+              -111.5809095930377,
+              33.32401699604743
+            ],
+            [
+              -111.5809095930377,
+              33.32416699604743
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "lotNumber": "881",
+        "street": "PALM SPRINGS DRIVE<br/>KATHERINE HEPBURN",
+        "section": "PALM SPRINGS DRIVE<br/>KATHERINE HEPBURN",
+        "address": "881 PALM SPRINGS DRIVE<br/>KATHERINE HEPBURN"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -111.5807745930377,
+              33.32416699604743
+            ],
+            [
+              -111.5806545930377,
+              33.32416699604743
+            ],
+            [
+              -111.5806545930377,
+              33.32401699604743
+            ],
+            [
+              -111.5807745930377,
+              33.32401699604743
+            ],
+            [
+              -111.5807745930377,
+              33.32416699604743
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "lotNumber": "882",
+        "street": "PALM SPRINGS DRIVE<br/>KATHERINE HEPBURN",
+        "section": "PALM SPRINGS DRIVE<br/>KATHERINE HEPBURN",
+        "address": "882 PALM SPRINGS DRIVE<br/>KATHERINE HEPBURN"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -111.5806395930377,
+              33.32416699604743
+            ],
+            [
+              -111.5805195930377,
+              33.32416699604743
+            ],
+            [
+              -111.5805195930377,
+              33.32401699604743
+            ],
+            [
+              -111.5806395930377,
+              33.32401699604743
+            ],
+            [
+              -111.5806395930377,
+              33.32416699604743
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "lotNumber": "883",
+        "street": "PALM SPRINGS DRIVE<br/>KATHERINE HEPBURN",
+        "section": "PALM SPRINGS DRIVE<br/>KATHERINE HEPBURN",
+        "address": "883 PALM SPRINGS DRIVE<br/>KATHERINE HEPBURN"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -111.5805045930377,
+              33.32416699604743
+            ],
+            [
+              -111.5803845930377,
+              33.32416699604743
+            ],
+            [
+              -111.5803845930377,
+              33.32401699604743
+            ],
+            [
+              -111.5805045930377,
+              33.32401699604743
+            ],
+            [
+              -111.5805045930377,
+              33.32416699604743
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "lotNumber": "884",
+        "street": "PALM SPRINGS DRIVE<br/>KATHERINE HEPBURN",
+        "section": "PALM SPRINGS DRIVE<br/>KATHERINE HEPBURN",
+        "address": "884 PALM SPRINGS DRIVE<br/>KATHERINE HEPBURN"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -111.5803695930377,
+              33.32416699604743
+            ],
+            [
+              -111.5802495930377,
+              33.32416699604743
+            ],
+            [
+              -111.5802495930377,
+              33.32401699604743
+            ],
+            [
+              -111.5803695930377,
+              33.32401699604743
+            ],
+            [
+              -111.5803695930377,
+              33.32416699604743
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "lotNumber": "885",
+        "street": "PALM SPRINGS DRIVE<br/>KATHERINE HEPBURN",
+        "section": "PALM SPRINGS DRIVE<br/>KATHERINE HEPBURN",
+        "address": "885 PALM SPRINGS DRIVE<br/>KATHERINE HEPBURN"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -111.5802345930377,
+              33.32416699604743
+            ],
+            [
+              -111.5801145930377,
+              33.32416699604743
+            ],
+            [
+              -111.5801145930377,
+              33.32401699604743
+            ],
+            [
+              -111.5802345930377,
+              33.32401699604743
+            ],
+            [
+              -111.5802345930377,
+              33.32416699604743
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "lotNumber": "886",
+        "street": "PALM SPRINGS DRIVE<br/>KATHERINE HEPBURN",
+        "section": "PALM SPRINGS DRIVE<br/>KATHERINE HEPBURN",
+        "address": "886 PALM SPRINGS DRIVE<br/>KATHERINE HEPBURN"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -111.5800995930377,
+              33.32416699604743
+            ],
+            [
+              -111.5799795930377,
+              33.32416699604743
+            ],
+            [
+              -111.5799795930377,
+              33.32401699604743
+            ],
+            [
+              -111.5800995930377,
+              33.32401699604743
+            ],
+            [
+              -111.5800995930377,
+              33.32416699604743
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "lotNumber": "887",
+        "street": "PALM SPRINGS DRIVE<br/>KATHERINE HEPBURN",
+        "section": "PALM SPRINGS DRIVE<br/>KATHERINE HEPBURN",
+        "address": "887 PALM SPRINGS DRIVE<br/>KATHERINE HEPBURN"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -111.5799645930377,
+              33.32416699604743
+            ],
+            [
+              -111.5798445930377,
+              33.32416699604743
+            ],
+            [
+              -111.5798445930377,
+              33.32401699604743
+            ],
+            [
+              -111.5799645930377,
+              33.32401699604743
+            ],
+            [
+              -111.5799645930377,
+              33.32416699604743
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "lotNumber": "888",
+        "street": "PALM SPRINGS DRIVE<br/>KATHERINE HEPBURN",
+        "section": "PALM SPRINGS DRIVE<br/>KATHERINE HEPBURN",
+        "address": "888 PALM SPRINGS DRIVE<br/>KATHERINE HEPBURN"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -111.5798295930377,
+              33.32416699604743
+            ],
+            [
+              -111.5797095930377,
+              33.32416699604743
+            ],
+            [
+              -111.5797095930377,
+              33.32401699604743
+            ],
+            [
+              -111.5798295930377,
+              33.32401699604743
+            ],
+            [
+              -111.5798295930377,
+              33.32416699604743
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "lotNumber": "889",
+        "street": "PALM SPRINGS DRIVE<br/>KATHERINE HEPBURN",
+        "section": "PALM SPRINGS DRIVE<br/>KATHERINE HEPBURN",
+        "address": "889 PALM SPRINGS DRIVE<br/>KATHERINE HEPBURN"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -111.5796945930377,
+              33.32416699604743
+            ],
+            [
+              -111.5795745930377,
+              33.32416699604743
+            ],
+            [
+              -111.5795745930377,
+              33.32401699604743
+            ],
+            [
+              -111.5796945930377,
+              33.32401699604743
+            ],
+            [
+              -111.5796945930377,
+              33.32416699604743
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "lotNumber": "890",
+        "street": "PALM SPRINGS DRIVE<br/>KATHERINE HEPBURN",
+        "section": "PALM SPRINGS DRIVE<br/>KATHERINE HEPBURN",
+        "address": "890 PALM SPRINGS DRIVE<br/>KATHERINE HEPBURN"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -111.5795595930377,
+              33.32416699604743
+            ],
+            [
+              -111.5794395930377,
+              33.32416699604743
+            ],
+            [
+              -111.5794395930377,
+              33.32401699604743
+            ],
+            [
+              -111.5795595930377,
+              33.32401699604743
+            ],
+            [
+              -111.5795595930377,
+              33.32416699604743
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "lotNumber": "891",
+        "street": "PALM SPRINGS DRIVE<br/>KATHERINE HEPBURN",
+        "section": "PALM SPRINGS DRIVE<br/>KATHERINE HEPBURN",
+        "address": "891 PALM SPRINGS DRIVE<br/>KATHERINE HEPBURN"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -111.5813145930377,
+              33.32400199604743
+            ],
+            [
+              -111.58119459303771,
+              33.32400199604743
+            ],
+            [
+              -111.58119459303771,
+              33.32385199604743
+            ],
+            [
+              -111.5813145930377,
+              33.32385199604743
+            ],
+            [
+              -111.5813145930377,
+              33.32400199604743
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "lotNumber": "892",
+        "street": "PALM SPRINGS DRIVE<br/>KATHERINE HEPBURN",
+        "section": "PALM SPRINGS DRIVE<br/>KATHERINE HEPBURN",
+        "address": "892 PALM SPRINGS DRIVE<br/>KATHERINE HEPBURN"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -111.5811795930377,
+              33.32400199604743
+            ],
+            [
+              -111.58105959303771,
+              33.32400199604743
+            ],
+            [
+              -111.58105959303771,
+              33.32385199604743
+            ],
+            [
+              -111.5811795930377,
+              33.32385199604743
+            ],
+            [
+              -111.5811795930377,
+              33.32400199604743
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "lotNumber": "893",
+        "street": "PALM SPRINGS DRIVE<br/>KATHERINE HEPBURN",
+        "section": "PALM SPRINGS DRIVE<br/>KATHERINE HEPBURN",
+        "address": "893 PALM SPRINGS DRIVE<br/>KATHERINE HEPBURN"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -111.5810445930377,
+              33.32400199604743
+            ],
+            [
+              -111.58092459303771,
+              33.32400199604743
+            ],
+            [
+              -111.58092459303771,
+              33.32385199604743
+            ],
+            [
+              -111.5810445930377,
+              33.32385199604743
+            ],
+            [
+              -111.5810445930377,
+              33.32400199604743
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "lotNumber": "894",
+        "street": "PALM SPRINGS DRIVE<br/>KATHERINE HEPBURN",
+        "section": "PALM SPRINGS DRIVE<br/>KATHERINE HEPBURN",
+        "address": "894 PALM SPRINGS DRIVE<br/>KATHERINE HEPBURN"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -111.5809095930377,
+              33.32400199604743
+            ],
+            [
+              -111.58078959303771,
+              33.32400199604743
+            ],
+            [
+              -111.58078959303771,
+              33.32385199604743
+            ],
+            [
+              -111.5809095930377,
+              33.32385199604743
+            ],
+            [
+              -111.5809095930377,
+              33.32400199604743
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "lotNumber": "895",
+        "street": "PALM SPRINGS DRIVE<br/>KATHERINE HEPBURN",
+        "section": "PALM SPRINGS DRIVE<br/>KATHERINE HEPBURN",
+        "address": "895 PALM SPRINGS DRIVE<br/>KATHERINE HEPBURN"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -111.5807745930377,
+              33.32400199604743
+            ],
+            [
+              -111.5806545930377,
+              33.32400199604743
+            ],
+            [
+              -111.5806545930377,
+              33.32385199604743
+            ],
+            [
+              -111.5807745930377,
+              33.32385199604743
+            ],
+            [
+              -111.5807745930377,
+              33.32400199604743
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "lotNumber": "896",
+        "street": "PALM SPRINGS DRIVE<br/>KATHERINE HEPBURN",
+        "section": "PALM SPRINGS DRIVE<br/>KATHERINE HEPBURN",
+        "address": "896 PALM SPRINGS DRIVE<br/>KATHERINE HEPBURN"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -111.5806395930377,
+              33.32400199604743
+            ],
+            [
+              -111.5805195930377,
+              33.32400199604743
+            ],
+            [
+              -111.5805195930377,
+              33.32385199604743
+            ],
+            [
+              -111.5806395930377,
+              33.32385199604743
+            ],
+            [
+              -111.5806395930377,
+              33.32400199604743
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "lotNumber": "897",
+        "street": "PALM SPRINGS DRIVE<br/>KATHERINE HEPBURN",
+        "section": "PALM SPRINGS DRIVE<br/>KATHERINE HEPBURN",
+        "address": "897 PALM SPRINGS DRIVE<br/>KATHERINE HEPBURN"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -111.5805045930377,
+              33.32400199604743
+            ],
+            [
+              -111.5803845930377,
+              33.32400199604743
+            ],
+            [
+              -111.5803845930377,
+              33.32385199604743
+            ],
+            [
+              -111.5805045930377,
+              33.32385199604743
+            ],
+            [
+              -111.5805045930377,
+              33.32400199604743
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "lotNumber": "898",
+        "street": "PALM SPRINGS DRIVE<br/>KATHERINE HEPBURN",
+        "section": "PALM SPRINGS DRIVE<br/>KATHERINE HEPBURN",
+        "address": "898 PALM SPRINGS DRIVE<br/>KATHERINE HEPBURN"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -111.5803695930377,
+              33.32400199604743
+            ],
+            [
+              -111.5802495930377,
+              33.32400199604743
+            ],
+            [
+              -111.5802495930377,
+              33.32385199604743
+            ],
+            [
+              -111.5803695930377,
+              33.32385199604743
+            ],
+            [
+              -111.5803695930377,
+              33.32400199604743
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "lotNumber": "899",
+        "street": "PALM SPRINGS DRIVE<br/>KATHERINE HEPBURN",
+        "section": "PALM SPRINGS DRIVE<br/>KATHERINE HEPBURN",
+        "address": "899 PALM SPRINGS DRIVE<br/>KATHERINE HEPBURN"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -111.5802345930377,
+              33.32400199604743
+            ],
+            [
+              -111.5801145930377,
+              33.32400199604743
+            ],
+            [
+              -111.5801145930377,
+              33.32385199604743
+            ],
+            [
+              -111.5802345930377,
+              33.32385199604743
+            ],
+            [
+              -111.5802345930377,
+              33.32400199604743
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "lotNumber": "900",
+        "street": "PALM SPRINGS DRIVE<br/>KATHERINE HEPBURN",
+        "section": "PALM SPRINGS DRIVE<br/>KATHERINE HEPBURN",
+        "address": "900 PALM SPRINGS DRIVE<br/>KATHERINE HEPBURN"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -111.5800995930377,
+              33.32400199604743
+            ],
+            [
+              -111.5799795930377,
+              33.32400199604743
+            ],
+            [
+              -111.5799795930377,
+              33.32385199604743
+            ],
+            [
+              -111.5800995930377,
+              33.32385199604743
+            ],
+            [
+              -111.5800995930377,
+              33.32400199604743
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "lotNumber": "901",
+        "street": "PALM SPRINGS DRIVE<br/>KATHERINE HEPBURN",
+        "section": "PALM SPRINGS DRIVE<br/>KATHERINE HEPBURN",
+        "address": "901 PALM SPRINGS DRIVE<br/>KATHERINE HEPBURN"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -111.5799645930377,
+              33.32400199604743
+            ],
+            [
+              -111.5798445930377,
+              33.32400199604743
+            ],
+            [
+              -111.5798445930377,
+              33.32385199604743
+            ],
+            [
+              -111.5799645930377,
+              33.32385199604743
+            ],
+            [
+              -111.5799645930377,
+              33.32400199604743
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "lotNumber": "902",
+        "street": "PALM SPRINGS DRIVE<br/>KATHERINE HEPBURN",
+        "section": "PALM SPRINGS DRIVE<br/>KATHERINE HEPBURN",
+        "address": "902 PALM SPRINGS DRIVE<br/>KATHERINE HEPBURN"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -111.5798295930377,
+              33.32400199604743
+            ],
+            [
+              -111.5797095930377,
+              33.32400199604743
+            ],
+            [
+              -111.5797095930377,
+              33.32385199604743
+            ],
+            [
+              -111.5798295930377,
+              33.32385199604743
+            ],
+            [
+              -111.5798295930377,
+              33.32400199604743
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "lotNumber": "903",
+        "street": "PALM SPRINGS DRIVE<br/>KATHERINE HEPBURN",
+        "section": "PALM SPRINGS DRIVE<br/>KATHERINE HEPBURN",
+        "address": "903 PALM SPRINGS DRIVE<br/>KATHERINE HEPBURN"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -111.5796945930377,
+              33.32400199604743
+            ],
+            [
+              -111.5795745930377,
+              33.32400199604743
+            ],
+            [
+              -111.5795745930377,
+              33.32385199604743
+            ],
+            [
+              -111.5796945930377,
+              33.32385199604743
+            ],
+            [
+              -111.5796945930377,
+              33.32400199604743
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "lotNumber": "904",
+        "street": "PALM SPRINGS DRIVE<br/>KATHERINE HEPBURN",
+        "section": "PALM SPRINGS DRIVE<br/>KATHERINE HEPBURN",
+        "address": "904 PALM SPRINGS DRIVE<br/>KATHERINE HEPBURN"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -111.5795595930377,
+              33.32400199604743
+            ],
+            [
+              -111.5794395930377,
+              33.32400199604743
+            ],
+            [
+              -111.5794395930377,
+              33.32385199604743
+            ],
+            [
+              -111.5795595930377,
+              33.32385199604743
+            ],
+            [
+              -111.5795595930377,
+              33.32400199604743
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "lotNumber": "905",
+        "street": "PALM SPRINGS DRIVE<br/>KATHERINE HEPBURN",
+        "section": "PALM SPRINGS DRIVE<br/>KATHERINE HEPBURN",
+        "address": "905 PALM SPRINGS DRIVE<br/>KATHERINE HEPBURN"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -111.5813145930377,
+              33.32383699604743
+            ],
+            [
+              -111.58119459303771,
+              33.32383699604743
+            ],
+            [
+              -111.58119459303771,
+              33.323686996047435
+            ],
+            [
+              -111.5813145930377,
+              33.323686996047435
+            ],
+            [
+              -111.5813145930377,
+              33.32383699604743
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "lotNumber": "906",
+        "street": "PALM SPRINGS DRIVE<br/>KATHERINE HEPBURN",
+        "section": "PALM SPRINGS DRIVE<br/>KATHERINE HEPBURN",
+        "address": "906 PALM SPRINGS DRIVE<br/>KATHERINE HEPBURN"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -111.5811795930377,
+              33.32383699604743
+            ],
+            [
+              -111.58105959303771,
+              33.32383699604743
+            ],
+            [
+              -111.58105959303771,
+              33.323686996047435
+            ],
+            [
+              -111.5811795930377,
+              33.323686996047435
+            ],
+            [
+              -111.5811795930377,
+              33.32383699604743
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "lotNumber": "907",
+        "street": "PALM SPRINGS DRIVE<br/>KATHERINE HEPBURN",
+        "section": "PALM SPRINGS DRIVE<br/>KATHERINE HEPBURN",
+        "address": "907 PALM SPRINGS DRIVE<br/>KATHERINE HEPBURN"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -111.5810445930377,
+              33.32383699604743
+            ],
+            [
+              -111.58092459303771,
+              33.32383699604743
+            ],
+            [
+              -111.58092459303771,
+              33.323686996047435
+            ],
+            [
+              -111.5810445930377,
+              33.323686996047435
+            ],
+            [
+              -111.5810445930377,
+              33.32383699604743
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "lotNumber": "908",
+        "street": "PALM SPRINGS DRIVE<br/>KATHERINE HEPBURN",
+        "section": "PALM SPRINGS DRIVE<br/>KATHERINE HEPBURN",
+        "address": "908 PALM SPRINGS DRIVE<br/>KATHERINE HEPBURN"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -111.5809095930377,
+              33.32383699604743
+            ],
+            [
+              -111.58078959303771,
+              33.32383699604743
+            ],
+            [
+              -111.58078959303771,
+              33.323686996047435
+            ],
+            [
+              -111.5809095930377,
+              33.323686996047435
+            ],
+            [
+              -111.5809095930377,
+              33.32383699604743
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "lotNumber": "1081",
+        "street": "PALM SPRINGS DRIVE<br/>KATHERINE HEPBURN",
+        "section": "PALM SPRINGS DRIVE<br/>KATHERINE HEPBURN",
+        "address": "1081 PALM SPRINGS DRIVE<br/>KATHERINE HEPBURN"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -111.5807745930377,
+              33.32383699604743
+            ],
+            [
+              -111.5806545930377,
+              33.32383699604743
+            ],
+            [
+              -111.5806545930377,
+              33.323686996047435
+            ],
+            [
+              -111.5807745930377,
+              33.323686996047435
+            ],
+            [
+              -111.5807745930377,
+              33.32383699604743
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "lotNumber": "1082",
+        "street": "PALM SPRINGS DRIVE<br/>KATHERINE HEPBURN",
+        "section": "PALM SPRINGS DRIVE<br/>KATHERINE HEPBURN",
+        "address": "1082 PALM SPRINGS DRIVE<br/>KATHERINE HEPBURN"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -111.5806395930377,
+              33.32383699604743
+            ],
+            [
+              -111.5805195930377,
+              33.32383699604743
+            ],
+            [
+              -111.5805195930377,
+              33.323686996047435
+            ],
+            [
+              -111.5806395930377,
+              33.323686996047435
+            ],
+            [
+              -111.5806395930377,
+              33.32383699604743
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "lotNumber": "1083",
+        "street": "PALM SPRINGS DRIVE<br/>KATHERINE HEPBURN",
+        "section": "PALM SPRINGS DRIVE<br/>KATHERINE HEPBURN",
+        "address": "1083 PALM SPRINGS DRIVE<br/>KATHERINE HEPBURN"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -111.5805045930377,
+              33.32383699604743
+            ],
+            [
+              -111.5803845930377,
+              33.32383699604743
+            ],
+            [
+              -111.5803845930377,
+              33.323686996047435
+            ],
+            [
+              -111.5805045930377,
+              33.323686996047435
+            ],
+            [
+              -111.5805045930377,
+              33.32383699604743
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "lotNumber": "1084",
+        "street": "PALM SPRINGS DRIVE<br/>KATHERINE HEPBURN",
+        "section": "PALM SPRINGS DRIVE<br/>KATHERINE HEPBURN",
+        "address": "1084 PALM SPRINGS DRIVE<br/>KATHERINE HEPBURN"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -111.5803695930377,
+              33.32383699604743
+            ],
+            [
+              -111.5802495930377,
+              33.32383699604743
+            ],
+            [
+              -111.5802495930377,
+              33.323686996047435
+            ],
+            [
+              -111.5803695930377,
+              33.323686996047435
+            ],
+            [
+              -111.5803695930377,
+              33.32383699604743
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "lotNumber": "1085",
+        "street": "PALM SPRINGS DRIVE<br/>KATHERINE HEPBURN",
+        "section": "PALM SPRINGS DRIVE<br/>KATHERINE HEPBURN",
+        "address": "1085 PALM SPRINGS DRIVE<br/>KATHERINE HEPBURN"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -111.5802345930377,
+              33.32383699604743
+            ],
+            [
+              -111.5801145930377,
+              33.32383699604743
+            ],
+            [
+              -111.5801145930377,
+              33.323686996047435
+            ],
+            [
+              -111.5802345930377,
+              33.323686996047435
+            ],
+            [
+              -111.5802345930377,
+              33.32383699604743
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "lotNumber": "1086",
+        "street": "PALM SPRINGS DRIVE<br/>KATHERINE HEPBURN",
+        "section": "PALM SPRINGS DRIVE<br/>KATHERINE HEPBURN",
+        "address": "1086 PALM SPRINGS DRIVE<br/>KATHERINE HEPBURN"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -111.5800995930377,
+              33.32383699604743
+            ],
+            [
+              -111.5799795930377,
+              33.32383699604743
+            ],
+            [
+              -111.5799795930377,
+              33.323686996047435
+            ],
+            [
+              -111.5800995930377,
+              33.323686996047435
+            ],
+            [
+              -111.5800995930377,
+              33.32383699604743
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "lotNumber": "1087",
+        "street": "PALM SPRINGS DRIVE<br/>KATHERINE HEPBURN",
+        "section": "PALM SPRINGS DRIVE<br/>KATHERINE HEPBURN",
+        "address": "1087 PALM SPRINGS DRIVE<br/>KATHERINE HEPBURN"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -111.5799645930377,
+              33.32383699604743
+            ],
+            [
+              -111.5798445930377,
+              33.32383699604743
+            ],
+            [
+              -111.5798445930377,
+              33.323686996047435
+            ],
+            [
+              -111.5799645930377,
+              33.323686996047435
+            ],
+            [
+              -111.5799645930377,
+              33.32383699604743
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "lotNumber": "1088",
+        "street": "PALM SPRINGS DRIVE<br/>KATHERINE HEPBURN",
+        "section": "PALM SPRINGS DRIVE<br/>KATHERINE HEPBURN",
+        "address": "1088 PALM SPRINGS DRIVE<br/>KATHERINE HEPBURN"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -111.5798295930377,
+              33.32383699604743
+            ],
+            [
+              -111.5797095930377,
+              33.32383699604743
+            ],
+            [
+              -111.5797095930377,
+              33.323686996047435
+            ],
+            [
+              -111.5798295930377,
+              33.323686996047435
+            ],
+            [
+              -111.5798295930377,
+              33.32383699604743
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "lotNumber": "1089",
+        "street": "PALM SPRINGS DRIVE<br/>KATHERINE HEPBURN",
+        "section": "PALM SPRINGS DRIVE<br/>KATHERINE HEPBURN",
+        "address": "1089 PALM SPRINGS DRIVE<br/>KATHERINE HEPBURN"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -111.5796945930377,
+              33.32383699604743
+            ],
+            [
+              -111.5795745930377,
+              33.32383699604743
+            ],
+            [
+              -111.5795745930377,
+              33.323686996047435
+            ],
+            [
+              -111.5796945930377,
+              33.323686996047435
+            ],
+            [
+              -111.5796945930377,
+              33.32383699604743
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "lotNumber": "1090",
+        "street": "PALM SPRINGS DRIVE<br/>KATHERINE HEPBURN",
+        "section": "PALM SPRINGS DRIVE<br/>KATHERINE HEPBURN",
+        "address": "1090 PALM SPRINGS DRIVE<br/>KATHERINE HEPBURN"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -111.5795595930377,
+              33.32383699604743
+            ],
+            [
+              -111.5794395930377,
+              33.32383699604743
+            ],
+            [
+              -111.5794395930377,
+              33.323686996047435
+            ],
+            [
+              -111.5795595930377,
+              33.323686996047435
+            ],
+            [
+              -111.5795595930377,
+              33.32383699604743
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "lotNumber": "1091",
+        "street": "PALM SPRINGS DRIVE<br/>KATHERINE HEPBURN",
+        "section": "PALM SPRINGS DRIVE<br/>KATHERINE HEPBURN",
+        "address": "1091 PALM SPRINGS DRIVE<br/>KATHERINE HEPBURN"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -111.5813145930377,
+              33.32367199604743
+            ],
+            [
+              -111.58119459303771,
+              33.32367199604743
+            ],
+            [
+              -111.58119459303771,
+              33.32352199604743
+            ],
+            [
+              -111.5813145930377,
+              33.32352199604743
+            ],
+            [
+              -111.5813145930377,
+              33.32367199604743
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "lotNumber": "1092",
+        "street": "PALM SPRINGS DRIVE<br/>KATHERINE HEPBURN",
+        "section": "PALM SPRINGS DRIVE<br/>KATHERINE HEPBURN",
+        "address": "1092 PALM SPRINGS DRIVE<br/>KATHERINE HEPBURN"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -111.5811795930377,
+              33.32367199604743
+            ],
+            [
+              -111.58105959303771,
+              33.32367199604743
+            ],
+            [
+              -111.58105959303771,
+              33.32352199604743
+            ],
+            [
+              -111.5811795930377,
+              33.32352199604743
+            ],
+            [
+              -111.5811795930377,
+              33.32367199604743
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "lotNumber": "1093",
+        "street": "PALM SPRINGS DRIVE<br/>KATHERINE HEPBURN",
+        "section": "PALM SPRINGS DRIVE<br/>KATHERINE HEPBURN",
+        "address": "1093 PALM SPRINGS DRIVE<br/>KATHERINE HEPBURN"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -111.5810445930377,
+              33.32367199604743
+            ],
+            [
+              -111.58092459303771,
+              33.32367199604743
+            ],
+            [
+              -111.58092459303771,
+              33.32352199604743
+            ],
+            [
+              -111.5810445930377,
+              33.32352199604743
+            ],
+            [
+              -111.5810445930377,
+              33.32367199604743
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "lotNumber": "1094",
+        "street": "PALM SPRINGS DRIVE<br/>KATHERINE HEPBURN",
+        "section": "PALM SPRINGS DRIVE<br/>KATHERINE HEPBURN",
+        "address": "1094 PALM SPRINGS DRIVE<br/>KATHERINE HEPBURN"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -111.5809095930377,
+              33.32367199604743
+            ],
+            [
+              -111.58078959303771,
+              33.32367199604743
+            ],
+            [
+              -111.58078959303771,
+              33.32352199604743
+            ],
+            [
+              -111.5809095930377,
+              33.32352199604743
+            ],
+            [
+              -111.5809095930377,
+              33.32367199604743
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "lotNumber": "1095",
+        "street": "PALM SPRINGS DRIVE<br/>KATHERINE HEPBURN",
+        "section": "PALM SPRINGS DRIVE<br/>KATHERINE HEPBURN",
+        "address": "1095 PALM SPRINGS DRIVE<br/>KATHERINE HEPBURN"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -111.5807745930377,
+              33.32367199604743
+            ],
+            [
+              -111.5806545930377,
+              33.32367199604743
+            ],
+            [
+              -111.5806545930377,
+              33.32352199604743
+            ],
+            [
+              -111.5807745930377,
+              33.32352199604743
+            ],
+            [
+              -111.5807745930377,
+              33.32367199604743
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "lotNumber": "1096",
+        "street": "PALM SPRINGS DRIVE<br/>KATHERINE HEPBURN",
+        "section": "PALM SPRINGS DRIVE<br/>KATHERINE HEPBURN",
+        "address": "1096 PALM SPRINGS DRIVE<br/>KATHERINE HEPBURN"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -111.5806395930377,
+              33.32367199604743
+            ],
+            [
+              -111.5805195930377,
+              33.32367199604743
+            ],
+            [
+              -111.5805195930377,
+              33.32352199604743
+            ],
+            [
+              -111.5806395930377,
+              33.32352199604743
+            ],
+            [
+              -111.5806395930377,
+              33.32367199604743
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "lotNumber": "1097",
+        "street": "PALM SPRINGS DRIVE<br/>KATHERINE HEPBURN",
+        "section": "PALM SPRINGS DRIVE<br/>KATHERINE HEPBURN",
+        "address": "1097 PALM SPRINGS DRIVE<br/>KATHERINE HEPBURN"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -111.5805045930377,
+              33.32367199604743
+            ],
+            [
+              -111.5803845930377,
+              33.32367199604743
+            ],
+            [
+              -111.5803845930377,
+              33.32352199604743
+            ],
+            [
+              -111.5805045930377,
+              33.32352199604743
+            ],
+            [
+              -111.5805045930377,
+              33.32367199604743
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "lotNumber": "1098",
+        "street": "PALM SPRINGS DRIVE<br/>KATHERINE HEPBURN",
+        "section": "PALM SPRINGS DRIVE<br/>KATHERINE HEPBURN",
+        "address": "1098 PALM SPRINGS DRIVE<br/>KATHERINE HEPBURN"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -111.5803695930377,
+              33.32367199604743
+            ],
+            [
+              -111.5802495930377,
+              33.32367199604743
+            ],
+            [
+              -111.5802495930377,
+              33.32352199604743
+            ],
+            [
+              -111.5803695930377,
+              33.32352199604743
+            ],
+            [
+              -111.5803695930377,
+              33.32367199604743
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "lotNumber": "1099",
+        "street": "PALM SPRINGS DRIVE<br/>KATHERINE HEPBURN",
+        "section": "PALM SPRINGS DRIVE<br/>KATHERINE HEPBURN",
+        "address": "1099 PALM SPRINGS DRIVE<br/>KATHERINE HEPBURN"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -111.5802345930377,
+              33.32367199604743
+            ],
+            [
+              -111.5801145930377,
+              33.32367199604743
+            ],
+            [
+              -111.5801145930377,
+              33.32352199604743
+            ],
+            [
+              -111.5802345930377,
+              33.32352199604743
+            ],
+            [
+              -111.5802345930377,
+              33.32367199604743
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "lotNumber": "1100",
+        "street": "PALM SPRINGS DRIVE<br/>KATHERINE HEPBURN",
+        "section": "PALM SPRINGS DRIVE<br/>KATHERINE HEPBURN",
+        "address": "1100 PALM SPRINGS DRIVE<br/>KATHERINE HEPBURN"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -111.5800995930377,
+              33.32367199604743
+            ],
+            [
+              -111.5799795930377,
+              33.32367199604743
+            ],
+            [
+              -111.5799795930377,
+              33.32352199604743
+            ],
+            [
+              -111.5800995930377,
+              33.32352199604743
+            ],
+            [
+              -111.5800995930377,
+              33.32367199604743
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "lotNumber": "1101",
+        "street": "PALM SPRINGS DRIVE<br/>KATHERINE HEPBURN",
+        "section": "PALM SPRINGS DRIVE<br/>KATHERINE HEPBURN",
+        "address": "1101 PALM SPRINGS DRIVE<br/>KATHERINE HEPBURN"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -111.5799645930377,
+              33.32367199604743
+            ],
+            [
+              -111.5798445930377,
+              33.32367199604743
+            ],
+            [
+              -111.5798445930377,
+              33.32352199604743
+            ],
+            [
+              -111.5799645930377,
+              33.32352199604743
+            ],
+            [
+              -111.5799645930377,
+              33.32367199604743
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "lotNumber": "1102",
+        "street": "PALM SPRINGS DRIVE<br/>KATHERINE HEPBURN",
+        "section": "PALM SPRINGS DRIVE<br/>KATHERINE HEPBURN",
+        "address": "1102 PALM SPRINGS DRIVE<br/>KATHERINE HEPBURN"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -111.5798295930377,
+              33.32367199604743
+            ],
+            [
+              -111.5797095930377,
+              33.32367199604743
+            ],
+            [
+              -111.5797095930377,
+              33.32352199604743
+            ],
+            [
+              -111.5798295930377,
+              33.32352199604743
+            ],
+            [
+              -111.5798295930377,
+              33.32367199604743
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "lotNumber": "1103",
+        "street": "PALM SPRINGS DRIVE<br/>KATHERINE HEPBURN",
+        "section": "PALM SPRINGS DRIVE<br/>KATHERINE HEPBURN",
+        "address": "1103 PALM SPRINGS DRIVE<br/>KATHERINE HEPBURN"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -111.5796945930377,
+              33.32367199604743
+            ],
+            [
+              -111.5795745930377,
+              33.32367199604743
+            ],
+            [
+              -111.5795745930377,
+              33.32352199604743
+            ],
+            [
+              -111.5796945930377,
+              33.32352199604743
+            ],
+            [
+              -111.5796945930377,
+              33.32367199604743
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "lotNumber": "1104",
+        "street": "PALM SPRINGS DRIVE<br/>KATHERINE HEPBURN",
+        "section": "PALM SPRINGS DRIVE<br/>KATHERINE HEPBURN",
+        "address": "1104 PALM SPRINGS DRIVE<br/>KATHERINE HEPBURN"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -111.5795595930377,
+              33.32367199604743
+            ],
+            [
+              -111.5794395930377,
+              33.32367199604743
+            ],
+            [
+              -111.5794395930377,
+              33.32352199604743
+            ],
+            [
+              -111.5795595930377,
+              33.32352199604743
+            ],
+            [
+              -111.5795595930377,
+              33.32367199604743
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "lotNumber": "1105",
+        "street": "PALM SPRINGS DRIVE<br/>KATHERINE HEPBURN",
+        "section": "PALM SPRINGS DRIVE<br/>KATHERINE HEPBURN",
+        "address": "1105 PALM SPRINGS DRIVE<br/>KATHERINE HEPBURN"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -111.5813145930377,
+              33.32350699604743
+            ],
+            [
+              -111.58119459303771,
+              33.32350699604743
+            ],
+            [
+              -111.58119459303771,
+              33.32335699604743
+            ],
+            [
+              -111.5813145930377,
+              33.32335699604743
+            ],
+            [
+              -111.5813145930377,
+              33.32350699604743
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "lotNumber": "1106",
+        "street": "PALM SPRINGS DRIVE<br/>KATHERINE HEPBURN",
+        "section": "PALM SPRINGS DRIVE<br/>KATHERINE HEPBURN",
+        "address": "1106 PALM SPRINGS DRIVE<br/>KATHERINE HEPBURN"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -111.5811795930377,
+              33.32350699604743
+            ],
+            [
+              -111.58105959303771,
+              33.32350699604743
+            ],
+            [
+              -111.58105959303771,
+              33.32335699604743
+            ],
+            [
+              -111.5811795930377,
+              33.32335699604743
+            ],
+            [
+              -111.5811795930377,
+              33.32350699604743
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "lotNumber": "1107",
+        "street": "PALM SPRINGS DRIVE<br/>KATHERINE HEPBURN",
+        "section": "PALM SPRINGS DRIVE<br/>KATHERINE HEPBURN",
+        "address": "1107 PALM SPRINGS DRIVE<br/>KATHERINE HEPBURN"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -111.5810445930377,
+              33.32350699604743
+            ],
+            [
+              -111.58092459303771,
+              33.32350699604743
+            ],
+            [
+              -111.58092459303771,
+              33.32335699604743
+            ],
+            [
+              -111.5810445930377,
+              33.32335699604743
+            ],
+            [
+              -111.5810445930377,
+              33.32350699604743
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "lotNumber": "1108",
+        "street": "PALM SPRINGS DRIVE<br/>KATHERINE HEPBURN",
+        "section": "PALM SPRINGS DRIVE<br/>KATHERINE HEPBURN",
+        "address": "1108 PALM SPRINGS DRIVE<br/>KATHERINE HEPBURN"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -111.5809095930377,
+              33.32350699604743
+            ],
+            [
+              -111.58078959303771,
+              33.32350699604743
+            ],
+            [
+              -111.58078959303771,
+              33.32335699604743
+            ],
+            [
+              -111.5809095930377,
+              33.32335699604743
+            ],
+            [
+              -111.5809095930377,
+              33.32350699604743
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "lotNumber": "915",
+        "street": "FRANK SINATRA",
+        "section": "FRANK SINATRA",
+        "address": "915 FRANK SINATRA"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -111.5859503047759,
+              33.32384360402444
+            ],
+            [
+              -111.58583030477591,
+              33.32384360402444
+            ],
+            [
+              -111.58583030477591,
+              33.32369360402444
+            ],
+            [
+              -111.5859503047759,
+              33.32369360402444
+            ],
+            [
+              -111.5859503047759,
+              33.32384360402444
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "lotNumber": "916",
+        "street": "FRANK SINATRA",
+        "section": "FRANK SINATRA",
+        "address": "916 FRANK SINATRA"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -111.5858153047759,
+              33.32384360402444
+            ],
+            [
+              -111.58569530477591,
+              33.32384360402444
+            ],
+            [
+              -111.58569530477591,
+              33.32369360402444
+            ],
+            [
+              -111.5858153047759,
+              33.32369360402444
+            ],
+            [
+              -111.5858153047759,
+              33.32384360402444
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "lotNumber": "930",
+        "street": "LUCILLE BALL",
+        "section": "LUCILLE BALL",
+        "address": "930 LUCILLE BALL"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -111.58528806024188,
+              33.32384360402444
+            ],
+            [
+              -111.58516806024188,
+              33.32384360402444
+            ],
+            [
+              -111.58516806024188,
+              33.32369360402444
+            ],
+            [
+              -111.58528806024188,
+              33.32369360402444
+            ],
+            [
+              -111.58528806024188,
+              33.32384360402444
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "lotNumber": "931",
+        "street": "LUCILLE BALL",
+        "section": "LUCILLE BALL",
+        "address": "931 LUCILLE BALL"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -111.58515306024188,
+              33.32384360402444
+            ],
+            [
+              -111.58503306024188,
+              33.32384360402444
+            ],
+            [
+              -111.58503306024188,
+              33.32369360402444
+            ],
+            [
+              -111.58515306024188,
+              33.32369360402444
+            ],
+            [
+              -111.58515306024188,
+              33.32384360402444
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "lotNumber": "950",
+        "street": "JIMMY STEWART",
+        "section": "JIMMY STEWART",
+        "address": "950 JIMMY STEWART"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -111.58462581570785,
+              33.32384360402444
+            ],
+            [
+              -111.58450581570786,
+              33.32384360402444
+            ],
+            [
+              -111.58450581570786,
+              33.32369360402444
+            ],
+            [
+              -111.58462581570785,
+              33.32369360402444
+            ],
+            [
+              -111.58462581570785,
+              33.32384360402444
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "lotNumber": "951",
+        "street": "JIMMY STEWART",
+        "section": "JIMMY STEWART",
+        "address": "951 JIMMY STEWART"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -111.58449081570785,
+              33.32384360402444
+            ],
+            [
+              -111.58437081570786,
+              33.32384360402444
+            ],
+            [
+              -111.58437081570786,
+              33.32369360402444
+            ],
+            [
+              -111.58449081570785,
+              33.32369360402444
+            ],
+            [
+              -111.58449081570785,
+              33.32384360402444
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "lotNumber": "970",
+        "street": "HENRY FONDA",
+        "section": "HENRY FONDA",
+        "address": "970 HENRY FONDA"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -111.58396357117383,
+              33.32384360402444
+            ],
+            [
+              -111.58384357117383,
+              33.32384360402444
+            ],
+            [
+              -111.58384357117383,
+              33.32369360402444
+            ],
+            [
+              -111.58396357117383,
+              33.32369360402444
+            ],
+            [
+              -111.58396357117383,
+              33.32384360402444
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "lotNumber": "971",
+        "street": "HENRY FONDA",
+        "section": "HENRY FONDA",
+        "address": "971 HENRY FONDA"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -111.58382857117383,
+              33.32384360402444
+            ],
+            [
+              -111.58370857117383,
+              33.32384360402444
+            ],
+            [
+              -111.58370857117383,
+              33.32369360402444
+            ],
+            [
+              -111.58382857117383,
+              33.32369360402444
+            ],
+            [
+              -111.58382857117383,
+              33.32384360402444
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "lotNumber": "990",
+        "street": "CLARK GABLE",
+        "section": "CLARK GABLE",
+        "address": "990 CLARK GABLE"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -111.5833013266398,
+              33.32384360402444
+            ],
+            [
+              -111.5831813266398,
+              33.32384360402444
+            ],
+            [
+              -111.5831813266398,
+              33.32369360402444
+            ],
+            [
+              -111.5833013266398,
+              33.32369360402444
+            ],
+            [
+              -111.5833013266398,
+              33.32384360402444
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "lotNumber": "991",
+        "street": "CLARK GABLE",
+        "section": "CLARK GABLE",
+        "address": "991 CLARK GABLE"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -111.5831663266398,
+              33.32384360402444
+            ],
+            [
+              -111.5830463266398,
+              33.32384360402444
+            ],
+            [
+              -111.5830463266398,
+              33.32369360402444
+            ],
+            [
+              -111.5831663266398,
+              33.32369360402444
+            ],
+            [
+              -111.5831663266398,
+              33.32384360402444
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "lotNumber": "1010",
+        "street": "SPENCER TRACY",
+        "section": "SPENCER TRACY",
+        "address": "1010 SPENCER TRACY"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -111.58263908210577,
+              33.32384360402444
+            ],
+            [
+              -111.58251908210578,
+              33.32384360402444
+            ],
+            [
+              -111.58251908210578,
+              33.32369360402444
+            ],
+            [
+              -111.58263908210577,
+              33.32369360402444
+            ],
+            [
+              -111.58263908210577,
+              33.32384360402444
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "lotNumber": "1011",
+        "street": "SPENCER TRACY",
+        "section": "SPENCER TRACY",
+        "address": "1011 SPENCER TRACY"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -111.58250408210577,
+              33.32384360402444
+            ],
+            [
+              -111.58238408210578,
+              33.32384360402444
+            ],
+            [
+              -111.58238408210578,
+              33.32369360402444
+            ],
+            [
+              -111.58250408210577,
+              33.32369360402444
+            ],
+            [
+              -111.58250408210577,
+              33.32384360402444
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "lotNumber": "1030",
+        "street": "HUMPHREY BOGART",
+        "section": "HUMPHREY BOGART",
+        "address": "1030 HUMPHREY BOGART"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -111.58197683757173,
+              33.32384360402444
+            ],
+            [
+              -111.58185683757173,
+              33.32384360402444
+            ],
+            [
+              -111.58185683757173,
+              33.32369360402444
+            ],
+            [
+              -111.58197683757173,
+              33.32369360402444
+            ],
+            [
+              -111.58197683757173,
+              33.32384360402444
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "lotNumber": "1031",
+        "street": "HUMPHREY BOGART",
+        "section": "HUMPHREY BOGART",
+        "address": "1031 HUMPHREY BOGART"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -111.58184183757173,
+              33.32384360402444
+            ],
+            [
+              -111.58172183757173,
+              33.32384360402444
+            ],
+            [
+              -111.58172183757173,
+              33.32369360402444
+            ],
+            [
+              -111.58184183757173,
+              33.32369360402444
+            ],
+            [
+              -111.58184183757173,
+              33.32384360402444
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "lotNumber": "1050",
+        "street": "GEORGE RAFT",
+        "section": "GEORGE RAFT",
+        "address": "1050 GEORGE RAFT"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -111.5813145930377,
+              33.32384360402444
+            ],
+            [
+              -111.58119459303771,
+              33.32384360402444
+            ],
+            [
+              -111.58119459303771,
+              33.32369360402444
+            ],
+            [
+              -111.5813145930377,
+              33.32369360402444
+            ],
+            [
+              -111.5813145930377,
+              33.32384360402444
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "lotNumber": "1051",
+        "street": "GEORGE RAFT",
+        "section": "GEORGE RAFT",
+        "address": "1051 GEORGE RAFT"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -111.5811795930377,
+              33.32384360402444
+            ],
+            [
+              -111.58105959303771,
+              33.32384360402444
+            ],
+            [
+              -111.58105959303771,
+              33.32369360402444
+            ],
+            [
+              -111.5811795930377,
+              33.32369360402444
+            ],
+            [
+              -111.5811795930377,
+              33.32384360402444
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "lotNumber": "1070",
+        "street": "JOHN GARFIELD",
+        "section": "JOHN GARFIELD",
+        "address": "1070 JOHN GARFIELD"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -111.5859503047759,
+              33.32352021200144
+            ],
+            [
+              -111.58583030477591,
+              33.32352021200144
+            ],
+            [
+              -111.58583030477591,
+              33.32337021200144
+            ],
+            [
+              -111.5859503047759,
+              33.32337021200144
+            ],
+            [
+              -111.5859503047759,
+              33.32352021200144
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "lotNumber": "1071",
+        "street": "JOHN GARFIELD",
+        "section": "JOHN GARFIELD",
+        "address": "1071 JOHN GARFIELD"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -111.5858153047759,
+              33.32352021200144
+            ],
+            [
+              -111.58569530477591,
+              33.32352021200144
+            ],
+            [
+              -111.58569530477591,
+              33.32337021200144
+            ],
+            [
+              -111.5858153047759,
+              33.32337021200144
+            ],
+            [
+              -111.5858153047759,
+              33.32352021200144
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "lotNumber": "1119",
+        "street": "JAMES CAGNEY",
+        "section": "JAMES CAGNEY",
+        "address": "1119 JAMES CAGNEY"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -111.58528806024188,
+              33.32352021200144
+            ],
+            [
+              -111.58516806024188,
+              33.32352021200144
+            ],
+            [
+              -111.58516806024188,
+              33.32337021200144
+            ],
+            [
+              -111.58528806024188,
+              33.32337021200144
+            ],
+            [
+              -111.58528806024188,
+              33.32352021200144
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}
