@@ -42,12 +42,23 @@ case" context. The cartographer's job starts from the territory's own files.
    → Hits / Does not hit" scenario. Use it as the template for the *shape*
    of a new card, not as content to copy into a different territory.
 
+   `examples.md` does double duty: it's both the teaching example *and*
+   currently the live map of `sunrise-map/`. There's no separate process
+   that keeps it fresh as the territory changes — per `rules.md`, if a card
+   and the source ever disagree, the source wins and the card is simply
+   stale. If you're re-running the cartographer against `sunrise-map/`
+   after it's changed, re-walk the rules and regenerate the affected cards
+   rather than trusting `examples.md` as ground truth.
+
 ## Two ways to use it
 
 **A. Read the existing map.** If you just want to know something about
 `sunrise-map/`, go straight to `examples.md`, read the Catalog table, open
 the one card you need, read its Hits / Does not hit, and stop. You do not
 need `identity.md` or `rules.md` to *read* a map — only to *make* one.
+Card claims are citations, not proof — trust them, but spot-checking a
+citation against the source it names (a quick grep, not a full read) is
+always in bounds and never counts as slurping the shelf.
 
 **B. Point it at a new territory.** Give the model this whole
 `cartographer/` folder plus a different repo/folder, and ask it to map that
